@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large trained models
+saved_models/random_forest.pkl
+saved_models/voting_classifier.pkl
+saved_models/stacking_classifier.pkl

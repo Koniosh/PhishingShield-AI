@@ -18,7 +18,7 @@ warnings.filterwarnings("ignore", category=FutureWarning)
 # ── Paths ─────────────────────────────────────────────────────────────────────
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODELS_DIR = os.path.join(BASE_DIR, "saved_models")
-PREPROC_DIR = os.path.join(BASE_DIR, "preprocessed_output")
+PREPROC_DIR = os.path.join(BASE_DIR, "preprocessed_ouput")
 
 # ── Load artefacts at startup ─────────────────────────────────────────────────
 print("Loading scaler and models …", flush=True)
@@ -140,4 +140,4 @@ def predict():
 
 
 if __name__ == "__main__":
-    app.run(debug=True, host="0.0.0.0", port=5000)
+    app.run(debug=True, host="0.0.0.0", port=5001)
